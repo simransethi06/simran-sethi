@@ -77,7 +77,7 @@ const Contact = () => {
         <div className='mt-8 text-center'>
           <p className='text-secondary text-[17px]'>
             Connect with me on{' '}
-            <a href='https://www.linkedin.com/in/simran-sethi' target='_blank' rel='noopener noreferrer'
+            <a href='https://www.linkedin.com/in/simran-sethi-6b2266331' target='_blank' rel='noopener noreferrer'
               className='text-yellow-500 underline'>LinkedIn</a>.
           </p>
         </div>

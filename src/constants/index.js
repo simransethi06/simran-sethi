@@ -65,7 +65,7 @@ const projects = [
       { name: "firebase", color: "pink-text-gradient" },
     ],
     image: web,
-    source_code_link: "https://github.com/simransethi",
+    source_code_link: "https://github.com/simransethi06/disaster-net",
   },
   {
     name: "VitalPath",
@@ -76,7 +76,7 @@ const projects = [
       { name: "mediapipe", color: "pink-text-gradient" },
     ],
     image: mobile,
-    source_code_link: "https://github.com/simransethi",
+    source_code_link: "https://github.com/simransethi06/VitalPath",
   },
   {
     name: "CollabForge",
@@ -87,7 +87,7 @@ const projects = [
       { name: "gemini-ai", color: "pink-text-gradient" },
     ],
     image: backend,
-    source_code_link: "https://github.com/simransethi",
+    source_code_link: "https://github.com/simransethi06/CollabForge",
   },
 ];
 

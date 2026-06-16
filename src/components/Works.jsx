@@ -59,7 +59,7 @@ const Works = () => {
       <div className='mt-20 text-center'>
         <p className='text-secondary text-[17px]'>
           Want to see more?{" "}
-          <a href='https://github.com/simransethi' target='_blank' rel='noopener noreferrer'
+          <a href='https://github.com/simransethi06' target='_blank' rel='noopener noreferrer'
             style={{ color: 'yellow', textDecoration: 'underline' }}>
             Check out my GitHub
           </a>
